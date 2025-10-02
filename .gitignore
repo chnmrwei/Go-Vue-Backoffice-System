@@ -1,0 +1,57 @@
+# -------- OS / 通用 --------
+.DS_Store
+Thumbs.db
+
+# -------- 日志文件 --------
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# -------- 环境变量文件（包含子项目）--------
+.env
+.env.*
+backend/.env
+frontend/.env
+
+# -------- Node/Vite/TypeScript --------
+node_modules/
+dist/
+.cache/
+.vite/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+
+# -------- IDE/编辑器 --------
+.vscode/
+.idea/
+*.iml
+
+# -------- 临时/构建输出 --------
+build/
+tmp/
+temp/
+
+# -------- Go 构建产物 --------
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+bin/
+vendor/
+# Go 其他
+coverage.out
+
+# -------- 前端子项目专用 --------
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# -------- 后端子项目专用 --------
+backend/vendor/
+backend/bin/
